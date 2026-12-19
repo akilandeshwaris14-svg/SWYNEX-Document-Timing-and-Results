@@ -1,0 +1,27 @@
+[2026-12-18 08:53:42 UTC] iverilog '-Wall' '-g2012' design.sv testbench.sv  && unbuffer vvp a.out  
+VCD info: dumpfile controller.vcd opened for output.
+PASS T01 reset=0 en=0 a=0 b=0 expected=0 observed=0
+PASS T02 reset=0 en=0 a=0 b=1 expected=0 observed=0
+PASS T03 reset=0 en=0 a=1 b=0 expected=0 observed=0
+PASS T04 reset=0 en=0 a=1 b=1 expected=0 observed=0
+PASS T05 reset=0 en=1 a=0 b=0 expected=0 observed=0
+PASS T06 reset=0 en=1 a=0 b=1 expected=0 observed=0
+PASS T07 reset=0 en=1 a=1 b=0 expected=0 observed=0
+PASS T08 reset=0 en=1 a=1 b=1 expected=1 observed=1
+PASS T09 reset=1 en=0 a=0 b=0 expected=0 observed=0
+PASS T10 reset=1 en=0 a=0 b=1 expected=0 observed=0
+PASS T11 reset=1 en=0 a=1 b=0 expected=0 observed=0
+PASS T12 reset=1 en=0 a=1 b=1 expected=0 observed=0
+PASS T13 reset=1 en=1 a=0 b=0 expected=0 observed=0
+PASS T14 reset=1 en=1 a=0 b=1 expected=0 observed=0
+PASS T15 reset=1 en=1 a=1 b=0 expected=0 observed=0
+FAIL T16 reset=1 en=1 a=1 b=1 expected=0 observed=1
+PASS X01_MISSING reset=0 en=1 a=1 b=x expected=x observed=x
+PASS X02_ON reset=0 en=1 a=1 b=1 expected=1 observed=1
+PASS X02_ENDROP reset=0 en=0 a=1 b=1 expected=0 observed=0
+PASS X03_ON reset=0 en=1 a=1 b=1 expected=1 observed=1
+FAIL X03_RESET reset=1 en=1 a=1 b=1 expected=0 observed=1
+SUMMARY total=21 passed=19 failed=2
+SOME TESTS FAILED
+testbench.sv:67: $finish called at 206000 (1ps)
+Done
